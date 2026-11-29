@@ -29,6 +29,7 @@ const research: Item[] = [
     title: "language of resistance",
     url: "https://languageofresistance.org/",
     date: "may '25",
+    image: "/images/languageofresistance.png",
     accent: { light: "#e11d48", dark: "#fb7185" },
   },
   {
